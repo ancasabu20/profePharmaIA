@@ -47,3 +47,6 @@ cd apps/web-portal
 npm install
 npm run dev
 ```
+
+<img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/45b502c8-e656-425f-9464-5ffafd44cce4" />
+
