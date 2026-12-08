@@ -1,0 +1,69 @@
+{
+  "app": {
+    "name": "ProfeFarma AI",
+    "tagline": "Gestión de Fórmulas FOMAG, Validación INVIMA y Domicilios para Docentes"
+  },
+  "roles": {
+    "teacher": "Soy Docente (Magisterio)",
+    "courier": "Soy Domiciliario",
+    "teacherBadge": "Portal Docente FOMAG",
+    "courierBadge": "Red de Domiciliarios Verificados"
+  },
+  "nav": {
+    "prescriptions": "Mis Fórmulas",
+    "deliveries": "Rastreo",
+    "availableRoutes": "Órdenes Disponibles",
+    "myDeliveries": "Mis Entregas",
+    "signOut": "Cerrar sesión"
+  },
+  "auth": {
+    "signIn": "Ingresar",
+    "register": "Registrarse",
+    "fullName": "Nombre Completo",
+    "documentId": "Cédula de Ciudadanía",
+    "phone": "Teléfono Celular",
+    "address": "Institución Educativa o Dirección de Entrega",
+    "vehicle": "Vehículo de Entrega",
+    "thermalBag": "Cuento con maleta térmica certificada (Cadena de frío)",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "submitLogin": "Entrar a ProfeFarma AI",
+    "submitRegister": "Crear Cuenta",
+    "vehicles": {
+      "motorcycle": "Motocicleta",
+      "bicycle": "Bicicleta",
+      "car": "Automóvil"
+    }
+  },
+  "teacher": {
+    "uploadTitle": "Enviar Fórmula Médica (IA + Datos Abiertos INVIMA)",
+    "uploadSubtitle": "Sube una foto o pega el texto de tu fórmula para validar registros CUM y asignar un domiciliario.",
+    "dispensaryLabel": "Punto de Dispensación Asignado",
+    "photoLabel": "Foto de la Fórmula Médica (Opcional)",
+    "textLabel": "Detalle de Medicamentos Recetados",
+    "textPlaceholder": "Ej:\nLosartan Potasico 50 mg - 30 tabletas\nAtorvastatina 20 mg - 30 tabletas",
+    "analyzeBtn": "Analizar Fórmula con IA y Solicitar Domicilio",
+    "analyzing": "Consultando LLM e INVIMA (datos.gov.co)...",
+    "successCreated": "¡Fórmula verificada con INVIMA y publicada para domiciliarios!",
+    "historyTitle": "Historial de Fórmulas Verificadas ({{count}})",
+    "aiGuide": "Guía de Uso Generada por IA",
+    "shortageWarning": "Alerta INVIMA: Posible desabastecimiento",
+    "invimaValid": "INVIMA Vigente • CUM: {{cum}}"
+  },
+  "courier": {
+    "boardTitle": "Órdenes de Medicamentos Listas para Recoger",
+    "boardSubtitle": "Acepta una orden, reclama en el dispensario con el token y entrega al docente.",
+    "acceptBtn": "Aceptar Domicilio",
+    "coldChainRequired": "Requiere Maleta Térmica",
+    "dispensary": "Dispensario",
+    "destination": "Entrega en",
+    "authToken": "Token Autorización Farmacia",
+    "confirmPinLabel": "PIN de 4 dígitos del Docente",
+    "confirmDeliveryBtn": "Confirmar Entrega",
+    "status": {
+      "pending_courier": "Esperando Domiciliario",
+      "in_transit": "En Camino",
+      "delivered": "Entregado"
+    }
+  }
+}

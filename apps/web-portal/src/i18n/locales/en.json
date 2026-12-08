@@ -1,0 +1,69 @@
+{
+  "app": {
+    "name": "ProfeFarma AI",
+    "tagline": "FOMAG Prescription AI Parser, INVIMA Open Data Check & Teacher Delivery"
+  },
+  "roles": {
+    "teacher": "I am a Teacher",
+    "courier": "I am a Courier",
+    "teacherBadge": "Teacher Portal",
+    "courierBadge": "Verified Courier Network"
+  },
+  "nav": {
+    "prescriptions": "Prescriptions",
+    "deliveries": "Tracking",
+    "availableRoutes": "Available Orders",
+    "myDeliveries": "My Deliveries",
+    "signOut": "Sign out"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "register": "Register",
+    "fullName": "Full Name",
+    "documentId": "National ID Number",
+    "phone": "Mobile Phone",
+    "address": "School Name or Home Delivery Address",
+    "vehicle": "Delivery Vehicle",
+    "thermalBag": "I have a certified thermal bag (Cold-chain ready)",
+    "email": "Email Address",
+    "password": "Password",
+    "submitLogin": "Enter ProfeFarma AI",
+    "submitRegister": "Create Account",
+    "vehicles": {
+      "motorcycle": "Motorcycle",
+      "bicycle": "Bicycle",
+      "car": "Car"
+    }
+  },
+  "teacher": {
+    "uploadTitle": "Submit Medical Prescription (AI + INVIMA Open Data)",
+    "uploadSubtitle": "Upload a prescription photo or paste medication details to verify CUM codes and dispatch a courier.",
+    "dispensaryLabel": "Assigned Pharmacy Dispensary",
+    "photoLabel": "Prescription Photo (Optional)",
+    "textLabel": "Prescribed Medications",
+    "textPlaceholder": "Example:\nLosartan Potassium 50 mg - 30 tablets\nAtorvastatin 20 mg - 30 tablets",
+    "analyzeBtn": "Analyze with AI & Request Courier",
+    "analyzing": "Querying LLM & INVIMA (datos.gov.co)...",
+    "successCreated": "Prescription verified with INVIMA and dispatched to couriers!",
+    "historyTitle": "Verified Prescriptions ({{count}})",
+    "aiGuide": "AI-Generated Patient Usage Guide",
+    "shortageWarning": "INVIMA Alert: Potential Shortage",
+    "invimaValid": "INVIMA Active • CUM: {{cum}}"
+  },
+  "courier": {
+    "boardTitle": "Medication Orders Ready for Pickup",
+    "boardSubtitle": "Accept an order, pick up at the pharmacy with the token, and deliver to the teacher.",
+    "acceptBtn": "Accept Delivery",
+    "coldChainRequired": "Thermal Bag Required",
+    "dispensary": "Dispensary",
+    "destination": "Deliver to",
+    "authToken": "Pharmacy Authorization Token",
+    "confirmPinLabel": "Teacher 4-Digit Delivery PIN",
+    "confirmDeliveryBtn": "Confirm Delivery",
+    "status": {
+      "pending_courier": "Waiting for Courier",
+      "in_transit": "In Transit",
+      "delivered": "Delivered"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "app": {
+    "name": "ProfeFarma AI",
+    "tagline": "Gestão de Receitas Médicas, Validação INVIMA e Entregas para Professores"
+  },
+  "roles": {
+    "teacher": "Sou Professor(a)",
+    "courier": "Sou Entregador(a)",
+    "teacherBadge": "Portal do Professor",
+    "courierBadge": "Rede de Entregadores Verificados"
+  },
+  "nav": {
+    "prescriptions": "Minhas Receitas",
+    "deliveries": "Rastreamento",
+    "availableRoutes": "Pedidos Disponíveis",
+    "myDeliveries": "Minhas Entregas",
+    "signOut": "Sair"
+  },
+  "auth": {
+    "signIn": "Entrar",
+    "register": "Cadastrar",
+    "fullName": "Nome Completo",
+    "documentId": "Documento de Identidade",
+    "phone": "Telefone Celular",
+    "address": "Escola ou Endereço de Entrega",
+    "vehicle": "Veículo de Entrega",
+    "thermalBag": "Possuo bolsa térmica certificada (Cadeia de frio)",
+    "email": "E-mail",
+    "password": "Senha",
+    "submitLogin": "Entrar no ProfeFarma AI",
+    "submitRegister": "Criar Conta",
+    "vehicles": {
+      "motorcycle": "Motocicleta",
+      "bicycle": "Bicicleta",
+      "car": "Carro"
+    }
+  },
+  "teacher": {
+    "uploadTitle": "Enviar Receita Médica (IA + Dados Abertos INVIMA)",
+    "uploadSubtitle": "Envie uma foto ou digite os medicamentos para validar o registro e solicitar um entregador.",
+    "dispensaryLabel": "Farmácia / Ponto de Dispensação",
+    "photoLabel": "Foto da Receita Médica (Opcional)",
+    "textLabel": "Medicamentos Prescritos",
+    "textPlaceholder": "Exemplo:\nLosartana Potássica 50 mg - 30 comprimidos\nAtorvastatina 20 mg - 30 comprimidos",
+    "analyzeBtn": "Analisar com IA e Solicitar Entrega",
+    "analyzing": "Consultando LLM e INVIMA (datos.gov.co)...",
+    "successCreated": "Receita verificada e enviada para entregadores!",
+    "historyTitle": "Receitas Verificadas ({{count}})",
+    "aiGuide": "Guia de Uso Gerado por IA",
+    "shortageWarning": "Alerta INVIMA: Possível falta no mercado",
+    "invimaValid": "INVIMA Ativo • CUM: {{cum}}"
+  },
+  "courier": {
+    "boardTitle": "Pedidos de Medicamentos Prontos para Retirada",
+    "boardSubtitle": "Aceite um pedido, retire na farmácia com o token e entregue ao professor.",
+    "acceptBtn": "Aceitar Entrega",
+    "coldChainRequired": "Requer Bolsa Térmica",
+    "dispensary": "Farmácia",
+    "destination": "Entregar em",
+    "authToken": "Token de Autorização da Farmácia",
+    "confirmPinLabel": "PIN de 4 dígitos do Professor",
+    "confirmDeliveryBtn": "Confirmar Entrega",
+    "status": {
+      "pending_courier": "Aguardando Entregador",
+      "in_transit": "Em Trânsito",
+      "delivered": "Entregue"
+    }
+  }
+}
